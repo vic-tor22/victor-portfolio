@@ -44,6 +44,24 @@ const projects = [
     github: "https://github.com/vic-tor22/opinionhub",
     live: "https://opinionhub-two.vercel.app/",
   },
+  {
+    name: "Kenya Explorer",
+    type: "Travel & Location Platform",
+    description:
+      "An interactive travel platform focused on exploring Kenya. Users can discover destinations, search for nearby places, view weather information, explore destination galleries, plan trips, manage travel activities, and receive reminders.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Supabase",
+      "Geoapify",
+      "Leaflet",
+      "OpenStreetMap",
+    ],
+    github: "https://github.com/vic-tor22/kenya-explorer",
+    live: "https://kenya-explorer-platform-8np23bx17-victormurkomen14-3394.vercel.app",
+  },
 ];
 
 const emailLink =
@@ -153,7 +171,7 @@ export default function Home() {
             <div>
               <h3>ICT / Software Engineering Attachment</h3>
               <p className="experience-organization">
-                Ministry of Lands, Public Works, Housing and Urban Development,2024.
+                Ministry of Lands, Public Works, Housing and Urban Development, 2024.
               </p>
             </div>
             <span className="experience-type">Attachment</span>
@@ -175,7 +193,10 @@ export default function Home() {
         </div>
 
         <article className="education-card">
-          <h3>Bachelor of Science in Software Engineering,graduated in the year 2025.</h3>
+          <h3>
+            Bachelor of Science in Software Engineering, graduated in the year
+            2025.
+          </h3>
           <p>Kirinyaga University</p>
           <p>Second Class Honours, Lower Division</p>
         </article>
@@ -238,7 +259,8 @@ export default function Home() {
           <p className="eyebrow">LET’S CONNECT</p>
           <h2>Contact Me</h2>
           <p className="section-description">
-            Actively seeking employment and internship opportunities in software development and IT.
+            Actively seeking employment and internship opportunities in
+            software development and IT.
           </p>
         </div>
 
@@ -252,9 +274,7 @@ export default function Home() {
 
           <p>
             <strong>Phone:</strong>{" "}
-            <a href="tel:+254712991420">
-              +254 712 991 420
-            </a>
+            <a href="tel:+254712991420">+254 712 991 420</a>
           </p>
 
           <p>
@@ -284,9 +304,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <p>
-          © {2026} Victor Murkomen. All rights reserved.
-        </p>
+        <p>© {2026} Victor Murkomen. All rights reserved.</p>
       </footer>
     </main>
   );
